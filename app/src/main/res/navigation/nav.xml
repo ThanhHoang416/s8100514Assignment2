@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home"
+    app:startDestination="@id/s8100514_login">
+    <fragment
+        android:id="@+id/s8100514_dash_board"
+        android:name="com.example.s8100514Assignment2.s8100514_dash_board"
+        android:label="fragment_s8100514_dash_board"
+        tools:layout="@layout/fragment_s8100514_dash_board" >
+        <action
+            android:id="@+id/action_s8100514_dash_board_to_s8100514_detail"
+            app:destination="@id/s8100514_detail" />
+    </fragment>
+    <fragment
+        android:id="@+id/s8100514_detail"
+        android:name="com.example.s8100514Assignment2.s8100514_detail"
+        android:label="fragment_s8100514_detail"
+        tools:layout="@layout/fragment_s8100514_detail" >
+        <action
+            android:id="@+id/action_s8100514_detail_to_s8100514_dash_board"
+            app:destination="@id/s8100514_dash_board" />
+    </fragment>
+    <fragment
+        android:id="@+id/s8100514_login"
+        android:name="com.example.s8100514Assignment2.s8100514_login"
+        android:label="fragment_s8100514_login"
+        tools:layout="@layout/fragment_s8100514_login" >
+        <action
+            android:id="@+id/action_s8100514_login_to_s8100514_dash_board"
+            app:destination="@id/s8100514_dash_board" />
+    </fragment>
+</navigation>
